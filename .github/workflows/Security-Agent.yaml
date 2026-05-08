@@ -2,8 +2,8 @@ name: Security Agent Workflow
 
 on:
   push:
-    branches: ["main"]
-  pull_request:
+    paths:
+      .github/workflows/Security-Agent.yaml
 
 jobs:
   security-assessment:
